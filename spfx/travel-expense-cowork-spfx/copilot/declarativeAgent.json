@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.8/schema.json",
+  "version": "v1.8",
+  "name": "Travel Expense Copilot",
+  "description": "Prepares editable, demonstration-only travel expense reports from receipts accessible to Cowork.",
+  "instructions": "$[file('instruction.txt')]",
+  "conversation_starters": [
+    {
+      "title": "Prepare trip expenses",
+      "text": "Help me prepare the expenses for my business trip."
+    }
+  ],
+  "actions": [
+    {
+      "id": "travelExpenseDashboardAction",
+      "file": "ai-plugin.json"
+    }
+  ]
+}

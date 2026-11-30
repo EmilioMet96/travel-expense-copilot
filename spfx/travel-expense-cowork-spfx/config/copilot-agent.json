@@ -1,0 +1,17 @@
+{
+  "$schema": "../node_modules/@microsoft/spfx-heft-plugins/lib-commonjs/plugins/copilotAgentPlugin/copilot-agent.schema.json",
+  "agents": [
+    {
+      "name": {
+        "default": "TravelExpenseDashboard Agent"
+      },
+      "description": {
+        "default": "Editable travel expense dashboard for Copilot Cowork."
+      },
+      "components": [
+        "68cd8ff1-b6d0-4422-8389-c8d59337964f"
+      ],
+      "toolDiscovery": "dynamic"
+    }
+  ]
+}

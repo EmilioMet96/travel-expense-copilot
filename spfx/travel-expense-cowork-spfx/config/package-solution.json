@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "travel-expense-cowork-spfx-client-side-solution",
+    "id": "e00bb81e-996f-474c-9f5e-19bce7596bd5",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "Travel Expense Copilot",
+      "websiteUrl": "https://www.microsoft.com/microsoft-365",
+      "privacyUrl": "https://privacy.microsoft.com",
+      "termsOfUseUrl": "https://www.microsoft.com/servicesagreement",
+      "mpnId": ""
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Editable, demonstration-only travel expense review in Microsoft 365 Copilot."
+      },
+      "longDescription": {
+        "default": "SPFx Copilot UX component for reviewing structured travel expense reports extracted by Cowork. No data is saved, approved, paid, or reimbursed."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "travel-expense-cowork-spfx Feature",
+        "description": "The feature that activates elements of the travel-expense-cowork-spfx solution.",
+        "id": "df99b9cf-b4de-43b2-baa6-86baec9b76cf",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/travel-expense-cowork-spfx.sppkg"
+  }
+}

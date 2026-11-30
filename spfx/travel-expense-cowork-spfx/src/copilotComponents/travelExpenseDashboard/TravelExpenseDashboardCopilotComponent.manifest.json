@@ -1,0 +1,25 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-component-manifest.schema.json",
+  "id": "68cd8ff1-b6d0-4422-8389-c8d59337964f",
+  "alias": "TravelExpenseDashboardCopilotComponent",
+  "componentType": "CopilotComponent",
+  "copilotType": "Ux",
+  "version": "*",
+  "manifestVersion": 2,
+
+  "capabilities": {
+    "availableDisplayModes": ["inline", "fullscreen"]
+  },
+
+  "tools": [
+    {
+      "name": "ShowExpenseReport",
+      "description": {
+        "default": "Use after extracting and normalizing at least one accessible travel receipt. Opens an editable expense dashboard for review. Do not use for general expense questions, before receipts are available, or to save, approve, pay, or reimburse."
+      },
+      "propertiesSchema": {
+        "id": "$../../../lib/copilotComponents/travelExpenseDashboard/TravelExpenseDashboardCopilotComponentProperties.js:default;"
+      }
+    }
+  ]
+}

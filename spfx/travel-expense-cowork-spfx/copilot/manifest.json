@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.29/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.29",
+  "version": "1.0.0",
+  "id": "7cdf7a61-8769-4315-8cb2-e6e33002e64b",
+  "developer": {
+    "name": "Contoso",
+    "websiteUrl": "https://www.contoso.com",
+    "privacyUrl": "https://www.contoso.com/privacy",
+    "termsOfUseUrl": "https://www.contoso.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "TravelExpenseDashboard Agent",
+    "full": "TravelExpenseDashboard Agent"
+  },
+  "description": {
+    "short": "Editable travel expense dashboard for Copilot Cowork.",
+    "full": "Editable travel expense dashboard for Copilot Cowork."
+  },
+  "accentColor": "#7438A3",
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "travelExpenseDashboardAgent",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  },
+  "permissions": ["identity"],
+  "validDomains": []
+}

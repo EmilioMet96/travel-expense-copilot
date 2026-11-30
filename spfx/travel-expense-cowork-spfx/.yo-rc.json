@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "travel-expense-cowork-spfx",
+    "environment": "spo",
+    "packageManager": "npm",
+    "skipFeatureDeployment": true,
+    "useGulp": false,
+    "componentType": "copilotComponent",
+    "template": "react",
+    "componentName": "TravelExpenseDashboard",
+    "componentDescription": "Editable travel expense dashboard for Copilot Cowork.",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.14.0",
+    "sdksVersions": {},
+    "version": "1.24.0",
+    "libraryName": "travel-expense-cowork-spfx",
+    "libraryId": "e00bb81e-996f-474c-9f5e-19bce7596bd5",
+    "solutionShortDescription": "travel-expense-cowork-spfx description"
+  }
+}

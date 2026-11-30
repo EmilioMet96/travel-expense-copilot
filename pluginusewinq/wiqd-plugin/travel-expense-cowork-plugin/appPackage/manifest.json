@@ -1,0 +1,47 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.29/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.29",
+  "version": "1.0.1",
+  "id": "${{TEAMS_APP_ID}}",
+  "developer": {
+    "name": "Emilio  Rodriguez Ortiz",
+    "websiteUrl": "https://www.example.com",
+    "privacyUrl": "https://www.example.com/privacy",
+    "termsOfUseUrl": "https://www.example.com/termofuse"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "travel-expense-cowork-plu${{APP_NAME_SUFFIX}}",
+    "full": "Full name for travel-expense-cowork-plugin"
+  },
+  "description": {
+    "short": "Short description for travel-expense-cowork-plugin",
+    "full": "Full description for travel-expense-cowork-plugin"
+  },
+  "accentColor": "#FFFFFF",
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ],
+  "validDomains": [],
+  "agentSkills": [
+    {
+      "folder": "skills/travel-expense-review"
+    }
+  ],
+  "agentConnectors": [
+    {
+      "id": "travel-expense-sharepoint-mcp",
+      "displayName": "Travel Expense SharePoint MCP",
+      "description": "Discovers the Travel Expense Copilot UX component from the deployed SPFx solution",
+      "toolSource": {
+        "remoteMcpServer": {
+          "mcpServerUrl": "https://aymindustriales.sharepoint.com/_api/mcp/spfx?solutionId=e00bb81e-996f-474c-9f5e-19bce7596bd5"
+        }
+      }
+    }
+  ]
+}
